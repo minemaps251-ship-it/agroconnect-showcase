@@ -6,7 +6,7 @@
 
 [Посмотреть интерфейс](docs/gallery.md) · [Пройти закупку по шагам](docs/product.md) · [Изучить устройство кода](docs/code-map.md) · [Архитектура](docs/architecture.md)
 
-![Первый экран главной страницы AgroConnect](assets/screenshots/10-home-hero.jpg)
+![Первый экран главной страницы AgroConnect](assets/screenshots/public/home.jpg)
 
 ## Как закупщик выбирает поставщиков
 
