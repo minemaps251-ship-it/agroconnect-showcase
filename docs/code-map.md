@@ -1,6 +1,6 @@
 # Как я организовал код AgroConnect
 
-[Обзор](../README.md) · [Архитектура](architecture.md) · [Сценарий закупки](product.md) · [Frontend](frontend.md) · [Backend](backend.md) · [Данные](database.md)
+[Обзор](../README.md) · [Архитектура](architecture.md) · [Сценарий закупки](product.md) · [Frontend](frontend.md) · [Backend](backend.md) · [Данные](database.md) · [Девять стратегий](business-logic.md)
 
 Когда закупщик сравнивает два предложения, ему нужно видеть, что изменилось в цене, сроках и составе поставщиков. Для меня главная техническая задача здесь — показать сопоставимые расчёты, даже если в это время меняются остатки.
 
