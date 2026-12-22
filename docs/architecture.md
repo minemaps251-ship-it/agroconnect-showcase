@@ -1,6 +1,6 @@
 # Архитектура и мой выбор решений
 
-[← На главную](../README.md) · [Карта кода и путь запроса](code-map.md)
+[← На главную](../README.md) · [Карта кода и путь запроса](code-map.md) · [Frontend](frontend.md) · [Backend](backend.md) · [Данные](database.md)
 
 ## Общая схема
 
