@@ -4,7 +4,7 @@
 
 Я — **Закирзянов Самат Расихович**. Я самостоятельно разработал AgroConnect от интерфейса и серверной логики до базы данных, инфраструктуры и автоматизированных проверок. Исходный код храню в закрытом репозитории.
 
-[Посмотреть интерфейс](docs/gallery.md) · [Пройти закупку по шагам](docs/product.md) · [Изучить устройство кода](docs/code-map.md) · [Архитектура](docs/architecture.md)
+[Интерактивная демонстрация](https://minemaps251-ship-it.github.io/agroconnect-showcase/) · [Галерея](docs/gallery.md) · [Пройти закупку по шагам](docs/product.md) · [Изучить устройство кода](docs/code-map.md) · [Архитектура](docs/architecture.md)
 
 ![Первый экран главной страницы AgroConnect](assets/screenshots/public/home.jpg)
 
